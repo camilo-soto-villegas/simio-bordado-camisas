@@ -4,7 +4,7 @@
 
 Laboratorio 1 de Gestión Industrial · Ingeniería Civil Mecatrónica, USACH · 2.º semestre 2026.
 
-![Modelo en 3D corriendo: camiones de llegada, despacho y desvío, almacén temporal y tres bordadoras](img/vista_3D_maquinas.png)
+![Modelo en 3D corriendo, con la cámara girando: camiones de llegada, despacho y desvío, almacén temporal y tres bordadoras](img/simulacion-3d.gif)
 
 ## El problema
 
