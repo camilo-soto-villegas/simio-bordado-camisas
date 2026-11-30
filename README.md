@@ -117,6 +117,10 @@ codigo/generar_polera.py          genera el símbolo 3D de la camisa (Collada .d
 - **Código C#:** requiere Windows con Simio instalado y licenciado, y el SDK de .NET. Cada programa tiene su `.csproj`, por ejemplo `dotnet build codigo/construir_modelo.csproj -c Release`. `construir_modelo` parte de un proyecto vacío guardado desde Simio.
 - **Código Python:** Python 3 sin paquetes externos.
 
+## Licencia
+
+El código, los datos, el diagrama y los textos de este repositorio van con licencia [MIT](LICENSE). El modelo `.spfx` y los símbolos 3D de Simio siguen además las condiciones de Simio Student Edition, explicadas abajo.
+
 ## Licencia de Simio
 
 El modelo se hizo con **Simio Student Edition**, de uso académico y no comercial. Según el aviso de esa edición, sus modelos no se pueden abrir con licencias comerciales de Simio. Los símbolos 3D vienen de la biblioteca incluida en Simio, salvo la camisa, que genera `generar_polera.py`. Este repositorio no incluye el instalador ni la clave de licencia de Simio.
